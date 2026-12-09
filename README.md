@@ -53,3 +53,18 @@ Student IDs are nine digits and begin with `029`. The data office computes `stud
 Open `CECS478_Project_Starter.ipynb` in Google Colab or Jupyter. Set `SCENARIO` in the first code cell and run the cell. In Colab, upload the scenario folder to the Files panel first. Read ZIP codes and student IDs as text so leading zeros are kept.
 
 The starter notebook only loads the files. Your team writes the analysis. Before you submit, restart the runtime and run every cell.
+
+## Group 6 - Scenario C - Basis Needs Survery - Adam Nguyen, Sothyra Yo, Leslie Lopez Arjon
+
+### Project Overview 
+
+In our Project we evaluate the privacy risks of releasing the (fictional) students basic needs survery data 
+to the Habor Food alliance. The goal is identify any potential privacy and security risks to protect students privacy
+while also perserving any useful information for the food pantry planning and grant applications.
+
+### To Run This Notebook
+1. open the "CECS478_Project_Starter.ipynb" file in vs code or jupyter
+2. Make sure that Scenerio C folder or "C_Basic_Needs_Survey" is there and has the three CSV files "leaked_roster.csv", "public_auxiliary.csv", "release_request"
+3. Make sure "SCENARIO" is set to "C_Basic_Needs_Survey"
+4. Make sure you have Pandas and Numpy installed 
+
